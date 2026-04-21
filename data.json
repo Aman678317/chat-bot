@@ -1,0 +1,36 @@
+{
+  "pricing": {
+    "basic": {
+      "price": "$29/month",
+      "videos_per_month": 10,
+      "resolution": "720p",
+      "features": ["Basic editing", "Standard templates"]
+    },
+    "pro": {
+      "price": "$79/month",
+      "videos_per_month": "unlimited",
+      "resolution": "4K",
+      "features": ["Advanced editing", "AI captions", "Custom branding", "Priority support"]
+    }
+  },
+  "policies": {
+    "refund_policy": "No refunds after 7 days",
+    "support": "24/7 support only available on Pro plan",
+    "cancellation": "Cancel anytime, no questions asked",
+    "trial": "14-day free trial available"
+  },
+  "faq": [
+    {
+      "question": "Can I upgrade or downgrade my plan?",
+      "answer": "Yes, you can change your plan anytime. Changes take effect next billing cycle."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major credit cards, PayPal, and bank transfers."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Yes, we offer a 14-day free trial with full access to the Pro plan."
+    }
+  ]
+}
